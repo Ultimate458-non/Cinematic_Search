@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Movie Finder</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+  <body>
+  <header class="top-bar">
+  <div class="auth-buttons">
+    <a href="login.html" class="auth-btn">Log In</a>
+    <a href="signup.html" class="auth-btn">Sign Up</a>
+  </div>
+</header>
+
+  <div class="container">
+    <h1>Movie World</h1>
+    <form id="search-form">
+      <input 
+        type="text" 
+        id="search-input" 
+        placeholder="Search for a movie..." 
+        autocomplete="off" 
+        required
+      />
+      <button type="submit">Search</button>
+    </form>
+    <!-- <div class="movie-slider">
+      <div class="slider-track" id="slider-track">
+        <!-- Movie cards will be injected here -->
+      
+      <div class="movie-slider-wrapper">
+        <button class="nav-arrow left" aria-label="Scroll left">&#10094;</button>
+  
+          <div class="movie-slider">
+            <div class="slider-track" id="slider-track">
+               <!-- Movie cards will be injected here -->
+          </div>
+       </div>
+  
+  <button class="nav-arrow right" aria-label="Scroll right">&#10095;</button>
+</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
